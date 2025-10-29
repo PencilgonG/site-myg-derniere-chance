@@ -1,0 +1,21 @@
+[2025-10-28T23:20:42.814Z] 🔌 Connecté à Neon...
+[2025-10-28T23:20:42.896Z] 📋 2 joueurs trouvés dans myg_profiles_view.
+[2025-10-28T23:20:42.897Z] 🧠 Scraping: Thx for tutorial (EUW)
+[2025-10-28T23:27:26.953Z] 🔌 Connecté à Neon...
+[2025-10-28T23:27:27.033Z] 📋 2 joueurs trouvés dans myg_profiles_view.
+[2025-10-28T23:27:27.034Z] 🧠 Scraping: Thx for tutorial (EUW)
+[2025-10-28T23:29:12.947Z] ⚠️ JSON invalide pour Thx for tutorial (stdout sauvegardé)
+[2025-10-28T23:29:12.947Z] ✅ Thx for tutorial terminé (exit 0)
+[2025-10-28T23:29:51.404Z] 🧠 Scraping: aram fétichiste (EUW)
+[2025-10-28T23:31:37.307Z] ⚠️ JSON invalide pour aram fétichiste (stdout sauvegardé)
+[2025-10-28T23:31:37.307Z] ✅ aram fétichiste terminé (exit 0)
+[2025-10-28T23:31:37.307Z] 🏁 Mise à jour terminée pour tous les joueurs.
+[2025-10-28T23:36:18.836Z] 🔌 Connecté à Neon...
+[2025-10-28T23:36:18.912Z] 📋 2 joueurs trouvés dans myg_profiles_view.
+[2025-10-28T23:36:18.913Z] 🧠 Scraping: Thx for tutorial (EUW)
+[2025-10-28T23:36:19.561Z] 💾 Thx for tutorial → sauvegardé (/workspaces/site/server/opgg-scraper/data/thx-for-tutorial.json)
+[2025-10-28T23:36:19.561Z] ✅ Thx for tutorial terminé (exit 0)
+[2025-10-28T23:36:53.482Z] 🧠 Scraping: aram fétichiste (EUW)
+[2025-10-28T23:36:54.112Z] 💾 aram fétichiste → sauvegardé (/workspaces/site/server/opgg-scraper/data/aram-f-tichiste.json)
+[2025-10-28T23:36:54.112Z] ✅ aram fétichiste terminé (exit 0)
+[2025-10-28T23:36:54.112Z] 🏁 Mise à jour terminée pour tous les joueurs.

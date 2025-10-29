@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  scraper:
+    build: .
+    environment:
+      - USER_AGENT=${USER_AGENT}
+      - OPGG_DEFAULT_REGION=${OPGG_DEFAULT_REGION:-euw}
+      - OPGG_MAX_RPS=${OPGG_MAX_RPS:-0.5}
+      - CACHE_TTL_HOURS=${CACHE_TTL_HOURS:-12}
+      - REDIS_URL=redis://redis:6379
+      - HEADLESS=${HEADLESS:-true}
+    depends_on:
+      - redis
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]

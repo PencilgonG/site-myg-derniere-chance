@@ -1,0 +1,12 @@
+[Unit]
+Description=Run OPGG scraper every 72 hours
+
+[Timer]
+OnCalendar=*-*-* *:00:00
+# Instead of OnCalendar you can use Persistent + OnBootSec/OnUnitActiveSec:
+OnBootSec=2min
+OnUnitActiveSec=259200   # 72h in seconds
+Persistent=true
+
+[Install]
+WantedBy=timers.target

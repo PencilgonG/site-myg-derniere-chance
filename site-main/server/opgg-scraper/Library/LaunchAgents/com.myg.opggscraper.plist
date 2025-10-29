@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.myg.opggscraper</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/local/bin/node</string>
+    <string>/path/to/server/opgg-scraper/dist/tools/run-schedule.js</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>259200</integer> <!-- 72h in seconds -->
+  <key>RunAtLoad</key>
+  <true/>
+  <key>WorkingDirectory</key>
+  <string>/path/to/server/opgg-scraper</string>
+  <key>StandardOutPath</key>
+  <string>/path/to/server/opgg-scraper/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/path/to/server/opgg-scraper/logs/launchd.err.log</string>
+</dict>
+</plist>

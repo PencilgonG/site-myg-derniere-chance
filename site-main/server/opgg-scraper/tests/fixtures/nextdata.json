@@ -1,0 +1,21 @@
+{
+  "props": {
+    "pageProps": {
+      "summoner": { "name": "Gin", "tagLine": "EUW" },
+      "ranked": {
+        "queue": "RANKED_SOLO_5x5",
+        "tier": "EMERALD",
+        "division": "II",
+        "leaguePoints": 64,
+        "wins": 102,
+        "losses": 95,
+        "seasonDisplay": "Split 3 / Season 14"
+      },
+      "mostChamps": [
+        { "name": "Talon", "games": 84, "wins": 45 },
+        { "name": "Zilean", "games": 40, "wins": 20 },
+        { "name": "Xerath", "games": 28, "wins": 16 }
+      ]
+    }
+  }
+}

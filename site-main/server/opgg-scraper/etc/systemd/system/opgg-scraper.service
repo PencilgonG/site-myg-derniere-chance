@@ -1,0 +1,12 @@
+[Unit]
+Description=OPGG Scraper (run-schedule)
+After=network.target
+
+[Service]
+Type=oneshot
+User=YOUR_USERNAME
+WorkingDirectory=/path/to/server/opgg-scraper
+Environment=NODE_ENV=production
+Environment=USER_AGENT=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+ExecStart=/usr/bin/node /path/to/server/opgg-scraper/dist/tools/run-schedule.js
+# leave Restart undefined for oneshot

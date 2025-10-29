@@ -1,0 +1,24 @@
+  {
+  "source": "opgg",
+  "profile": {
+    "region": "euw",
+    "query": "https://op.gg/fr/lol/summoners/euw/Thx%20for%20tutorial-thank#",
+    "resolvedUrl": "https://www.op.gg/summoners/euw/https://op.gg/fr/lol/summoners/euw/Thx%20for%20tutorial-thank-"
+  },
+  "ranked_solo": null,
+  "top_champions": [],
+  "attribution": {
+    "name": "OP.GG",
+    "url": "https://op.gg"
+  },
+  "errors": [
+    "antibot_detected",
+    "parse_failed",
+    "antibot_detected",
+    "parse_failed"
+  ],
+  "fetched_at": "2025-10-28T23:29:12.154Z",
+  "logs": {
+    "cache": "hit"
+  }
+}
